@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<suite name="TestNg Assignemnet">
+    <test name="Chrome test">
+        <classes>
+            <class name="TestNG_Assignments.Scenario1">
+            </class>
+        </classes>
+        <parameters>
+            <parameter name ="browser"  value="chrome"></parameter>
+        </parameters>
+    </test>
+
+    <test name ="Edge test">
+        <classes>
+            <class name="TestNG_Assignments.Scenario1">
+                <parameters>
+                    <parameter name="browser" value="edge"></parameter>
+                </parameters>
+            </class>
+        </classes>
+    </test>
+</suite>
